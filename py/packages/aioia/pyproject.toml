@@ -1,7 +1,7 @@
 [project]
 dependencies = [
   "asgiref>=3.8.1",
-  "granian>=2.0.1",
+  "granian>=2.7.4",
   "psutil>=7.0.0",
   "structlog>=25.1.0",
   "types-psutil>=7.0.0.20250218",
